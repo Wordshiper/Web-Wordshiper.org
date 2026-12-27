@@ -12,9 +12,9 @@ declare const HTMLRewriter: {
   };
 };
 
-const TITLE = "워십퍼 후원 · Help launch Wordshiper";
+const TITLE = "Help launch Wordshiper";
 const DESCRIPTION =
-  "하루 한 구절의 말씀을 기억하고, 기도하고, 나누는 앱 Wordshiper의 첫 버전 개발을 함께해 주세요. 12개월 개발 목표 US $70,000 · One verse a day. A life of worship.";
+  "Help build Wordshiper, an app to remember one Bible verse a day, pray with it, and share it. Proposed 12-month development goal: $70,000. One verse a day. A life of worship.";
 const IMAGE_PATH = "/campaign/en/hero.jpg";
 const IMAGE_ALT = "Help build Wordshiper. One verse a day. A life of worship.";
 
