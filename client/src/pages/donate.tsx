@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 import { useCopy } from "@/data/renewal-copy";
 import { useLanguage } from "@/hooks/use-language";
-import { brandDisplayForLanguage } from "@/data/brand";
 import {
   CAMPAIGN_GOAL_USD,
   GIVEBUTTER_CAMPAIGN_URL,
@@ -45,14 +44,13 @@ export default function DonatePage() {
   const copy = useCopy();
   const d = copy.donate;
   const { currentLanguage } = useLanguage();
-  const brandAlt = brandDisplayForLanguage(currentLanguage);
   const story = campaignPanels(currentLanguage);
   const ko = currentLanguage === "ko";
 
   return (
     <div className="min-h-screen bg-white font-ui">
       <SEO
-        title={`${brandAlt} — ${d.title}`}
+        title="Wordshiper"
         description={d.sub}
         url="https://www.wordshiper.org/donation"
       />
