@@ -12,7 +12,7 @@ interface SEOProps {
 export default function SEO({ 
   title = 'Wordshiper - Bible Memorization Platform',
   description = 'Memorize Scripture. 15 Minutes a Day. A Life Transformed! Experience daily transformation with AI-powered Bible memorization in 25 languages.',
-  image = 'https://www.wordshiper.org/og-image.png',
+  image = 'https://www.wordshiper.org/share-icon.png',
   url = 'https://www.wordshiper.org',
   type = 'website'
 }: SEOProps) {
@@ -38,7 +38,7 @@ export default function SEO({
       <meta property="og:locale" content={currentLanguage} />
 
       {/* Twitter */}
-      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:card" content="summary" />
       <meta property="twitter:url" content={url} />
       <meta property="twitter:title" content={fullTitle} />
       <meta property="twitter:description" content={description} />
